@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ayush Vyavhare - Information Technology Student Portfolio">
+    <title>Ayush Vyavhare | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="header">
+    <nav class="navbar container">
+        <a href="#home" class="logo">Ayush<span>.</span></a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#experience" class="nav-link">Experience</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <button id="themeToggle" class="theme-btn" aria-label="Toggle dark mode">🌙</button>
+    </nav>
+</header>
+
+<main>
+<section id="home" class="hero">
+    <div class="container hero-container">
+        <div class="hero-content reveal">
+            <p class="hero-small">Hello, I'm</p>
+            <h1>Ayush <span>Vyavhare</span></h1>
+            <h2>Information Technology Student</h2>
+            <p class="hero-description">
+                Passionate about Full Stack Development, Artificial Intelligence and Machine Learning.
+                I enjoy building practical and innovative technology solutions.
+            </p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn primary-btn">View Projects</a>
+                <a href="#contact" class="btn secondary-btn">Contact Me</a>
+            </div>
+            <div class="social-links">
+                <a href="https://github.com/ayushvyavhare9488" target="_blank" rel="noopener">GitHub</a>
+                <a href="https://www.linkedin.com/in/ayush-vyavhare-720723293" target="_blank" rel="noopener">LinkedIn</a>
+            </div>
+        </div>
+        <div class="hero-image reveal">
+            <div class="profile-card">
+                <div class="profile-circle">
+                  <img src="c:\Users\Ayush\Downloads\ChatGPT Image Feb 13, 2026, 11_56_58 AM.png" alt="Ayush Vyavhare">
+                </div>
+                <h3>Developer</h3>
+                <p>AI & Full Stack Enthusiast</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="about" class="section">
+    <div class="container">
+        <div class="section-title reveal">
+            <p>Get To Know Me</p>
+            <h2>About <span>Me</span></h2>
+        </div>
+        <div class="about-grid">
+            <div class="about-text reveal">
+                <h3>I'm an IT Student & Developer</h3>
+                <p>I am pursuing a Bachelor of Engineering in Information Technology. I am interested in software development, artificial intelligence, machine learning and modern web technologies.</p>
+                <p>I enjoy developing projects that solve real-world problems and continuously improving my programming and technical skills.</p>
+                <div class="about-details">
+                    <div><strong>Education</strong><span>BE Information Technology</span></div>
+                    <div><strong>Location</strong><span>Pune, Maharashtra</span></div>
+                    <div><strong>Focus</strong><span>AI / ML & Full Stack</span></div>
+                </div>
+            </div>
+            <div class="stats-grid reveal">
+                <div class="stat-card"><h3>8.02</h3><p>CGPA</p></div>
+                <div class="stat-card"><h3>5+</h3><p>Projects</p></div>
+                <div class="stat-card"><h3>2+</h3><p>Internships</p></div>
+                <div class="stat-card"><h3>10+</h3><p>Technologies</p></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="skills" class="section skills-section">
+    <div class="container">
+        <div class="section-title reveal">
+            <p>My Technical Skills</p>
+            <h2>Skills & <span>Technologies</span></h2>
+        </div>
+        <div class="skills-grid">
+            <div class="skill-card reveal"><div class="skill-header"><span>Java</span><span>85%</span></div><div class="progress"><div class="progress-bar" data-progress="85"></div></div></div>
+            <div class="skill-card reveal"><div class="skill-header"><span>Python</span><span>80%</span></div><div class="progress"><div class="progress-bar" data-progress="80"></div></div></div>
+            <div class="skill-card reveal"><div class="skill-header"><span>HTML & CSS</span><span>90%</span></div><div class="progress"><div class="progress-bar" data-progress="90"></div></div></div>
+            <div class="skill-card reveal"><div class="skill-header"><span>JavaScript</span><span>75%</span></div><div class="progress"><div class="progress-bar" data-progress="75"></div></div></div>
+            <div class="skill-card reveal"><div class="skill-header"><span>Machine Learning</span><span>75%</span></div><div class="progress"><div class="progress-bar" data-progress="75"></div></div></div>
+            <div class="skill-card reveal"><div class="skill-header"><span>MongoDB</span><span>70%</span></div><div class="progress"><div class="progress-bar" data-progress="70"></div></div></div>
+        </div>
+    </div>
+</section>
+
+<section id="projects" class="section">
+    <div class="container">
+        <div class="section-title reveal">
+            <p>My Work</p>
+            <h2>Featured <span>Projects</span></h2>
+        </div>
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="web">Web</button>
+            <button class="filter-btn" data-filter="ai">AI / ML</button>
+            <button class="filter-btn" data-filter="java">Java</button>
+        </div>
+        <div class="projects-grid">
+            <article class="project-card reveal" data-category="ai">
+                <div class="project-icon">🤖</div>
+                <div class="project-content">
+                    <span class="project-category">AI / ML</span>
+                    <h3>Fake News Detection System</h3>
+                    <p>Machine learning based system that classifies news articles as real or fake using text processing and classification algorithms.</p>
+                    <div class="tech-stack"><span>Python</span><span>ML</span><span>TF-IDF</span><span>Scikit-learn</span></div>
+                    <a href="#" class="project-link">View Project →</a>
+                </div>
+            </article>
+
+            <article class="project-card reveal" data-category="java">
+                <div class="project-icon">🍔</div>
+                <div class="project-content">
+                    <span class="project-category">Java</span>
+                    <h3>Food Delivery System</h3>
+                    <p>Core Java application demonstrating OOP concepts, collections, restaurants, food items, carts, orders and delivery management.</p>
+                    <div class="tech-stack"><span>Java</span><span>OOP</span><span>Collections</span></div>
+                    <a href="#" class="project-link">View Project →</a>
+                </div>
+            </article>
+
+        
+
+            <article class="project-card reveal" data-category="ai">
+                <div class="project-icon">🌫️</div>
+                <div class="project-content">
+                    <span class="project-category">AI / ML</span>
+                    <h3>Air Quality Prediction</h3>
+                    <p>Machine learning project for predicting air quality using environmental and time-based features.</p>
+                    <div class="tech-stack"><span>Python</span><span>Pandas</span><span>Scikit-learn</span></div>
+                    <a href="#" class="project-link">View Project →</a>
+                </div>
+            </article>
+
+        
+        </div>
+    </div>
+</section>
+
+<section id="experience" class="section experience-section">
+    <div class="container">
+        <div class="section-title reveal">
+            <p>My Journey</p>
+            <h2>Experience & <span>Achievements</span></h2>
+        </div>
+        <div class="timeline">
+            <div class="timeline-item reveal"><div class="timeline-dot"></div><div class="timeline-content"><span>2026</span><h3>AI / ML Internship</h3><p>Worked on practical artificial intelligence and machine learning concepts and project development.</p></div></div>
+            <div class="timeline-item reveal"><div class="timeline-dot"></div><div class="timeline-content"><span>2025</span><h3>AICTE–Shell Internship</h3><p>Completed a project-based internship focused on Artificial Intelligence, Data Analytics and Green Skills.</p></div></div>
+            <div class="timeline-item reveal"><div class="timeline-dot"></div><div class="timeline-content"><span>2025</span><h3>Hackathon Participation</h3><p>Participated in technology-focused hackathons and worked on innovative problem-solving ideas.</p></div></div>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="section">
+    <div class="container">
+        <div class="section-title reveal">
+            <p>Let's Connect</p>
+            <h2>Contact <span>Me</span></h2>
+        </div>
+        <div class="contact-grid">
+            <div class="contact-info reveal">
+                <h3>Have a project in mind?</h3>
+                <p>Feel free to contact me for collaboration, internships, projects or opportunities.</p>
+                <div class="contact-details">
+                    <div><strong>Email</strong><p>ayushvyavhare9488@gmail.com</p></div>
+                    <div><strong>Location</strong><p>Pune, Maharashtra, India</p></div>
+                </div>
+            </div>
+
+            <form id="contactForm" class="contact-form reveal">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" placeholder="Enter your name" required>
+                    <small class="error" id="nameError"></small>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" placeholder="Enter your email" required>
+                    <small class="error" id="emailError"></small>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" rows="5" placeholder="Write your message..." required></textarea>
+                    <small class="error" id="messageError"></small>
+                </div>
+                <button type="submit" class="btn primary-btn">Send Message</button>
+                <p id="formMessage"></p>
+            </form>
+        </div>
+    </div>
+</section>
+</main>
+
+<footer class="footer">
+    <div class="container footer-content">
+        <div>
+            <h3>Ayush<span>.</span></h3>
+            <p>Building ideas with technology.</p>
+        </div>
+        <div class="visitor-counter">
+            <span>Visitors</span>
+            <strong id="visitorCount">0</strong>
+        </div>
+    </div>
+    <div class="copyright">
+        <p>© <span id="year"></span> Ayush Vyavhare. All Rights Reserved.</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
